@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b2118">
+<title>Capi Aventura</title>
+<meta name="description" content="Explora una isla de bosques, acantilados y aguas termales con un capibara, en solitario o con amigos.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='18' r='12' fill='%23f58a12'/><path d='M16 6c4-5 9-3 9-3s-2 5-9 3' fill='%234f8a2a'/></svg>">
+  <script type="module" crossorigin src="./assets/index--nYOkxX1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B89_sGA5.css">
+</head>
+<body>
+<canvas id="view" aria-label="Vista del juego"></canvas>
+<div id="hud" hidden>
+  <div id="compass"><canvas width="720" height="60"></canvas></div>
+  <p id="goal" aria-live="polite"></p>
+  <div id="team" hidden></div>
+  <button id="prompt" type="button" hidden></button>
+  <div id="tip" role="status"></div>
+</div>
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <button id="t-jump" type="button">Saltar</button>
+  <button id="t-top" type="button" hidden>Mirador</button>
+  <button id="t-pause" type="button">Pausa</button>
+</div>
+<div id="talk" hidden role="dialog" aria-live="polite"><strong></strong><p></p><span class="desk">E o clic para seguir</span><span class="mob">Toca para seguir</span></div>
+<section id="menu">
+  <h1>Capi Aventura</h1>
+  <div id="setup">
+    <p class="lead">Una isla, una mochila y muchas ganas de baño caliente.</p>
+    <fieldset id="skins"><legend>Elige tu capibara</legend><div></div></fieldset>
+    <button id="play" class="main" type="button" disabled>Cargando…</button>
+    <h2>En equipo, hasta 6 amigos</h2>
+    <label class="field">Tu nombre <input id="name" maxlength="14" autocomplete="nickname" spellcheck="false"></label>
+    <div class="modes">
+      <button id="create" type="button" disabled>Crear sala</button>
+      <form id="join"><input id="code" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD" aria-label="Código de la sala"><button id="enter" disabled>Entrar</button></form>
+    </div>
+    <p id="msg" role="status"></p>
+  </div>
+  <div id="paused" hidden>
+    <p id="invite" hidden>Código de la sala: <strong></strong><br><span>Tus amigos escriben este código al entrar, o abren tu enlace.</span><br><button id="share" type="button">Compartir enlace</button></p>
+    <button id="resume" class="main" type="button">Continuar</button>
+    <button id="quit" type="button">Salir al inicio</button>
+  </div>
+  <dl class="desk">
+    <div><dt>W A S D</dt><dd>Moverse</dd></div>
+    <div><dt>Ratón</dt><dd>Mirar</dd></div>
+    <div><dt>Shift</dt><dd>Correr</dd></div>
+    <div><dt>Espacio</dt><dd>Saltar y, en el aire, abrir el ala</dd></div>
+    <div><dt>E</dt><dd>Hablar</dd></div>
+    <div><dt>Esc</dt><dd>Pausa</dd></div>
+  </dl>
+  <p class="mob how">Mueve el pulgar izquierdo para andar y llévalo al borde para correr. Desliza el derecho para mirar.</p>
+</section>
+</body>
+</html>
